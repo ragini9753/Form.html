@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: rgb(216, 214, 205);
+    }
+
+    h2 {
+      text-align: center;
+      color: green;
+    }
+
+    form {
+      width: 800px;
+      margin: auto;
+      background-color: white;
+      padding: 20px;
+      border: 2px solid gray;
+    }
+
+    fieldset {
+      margin-bottom: 20px;
+      border: 1px solid grey;
+      padding: 15px;
+    }
+
+    legend {
+      font-weight: bold;
+      color: darkblue;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input,
+    select,
+    textarea {
+      padding: 5px;
+      margin-top: 5px;
+    }
+
+    input[type="submit"],
+    input[type="reset"],
+    input[type="button"] {
+      background-color: darkblue;
+      color: white;
+    }
+
+    input[type="submit"]:hover,
+    input[type="reset"]:hover,
+    input[type="button"]:hover {
+      background-color: rgb(40, 70, 40);
+    }
+
+    nav {
+      text-align: center;
+      padding: 5px;
+      background-color: rgb(158, 136, 136);
+
+    }
+
+    nav a {
+      text-decoration: none;
+      padding: 5px;
+      font-weight: bold;
+      font-size: 17px;
+      margin: auto;
+    }
+
+    nav a:hover {
+      background-color: rgb(194, 203, 207);
+      padding: 4px;
+    }
+
+    div {
+      background-color: rgb(234, 231, 231);
+    }
+
+    img {
+      width: 100px;
+      height:100px;
+      padding: 20px;
+    }
+    .header{
+      display: flex;
+      align-items: center;
+    }
+    .header h1{
+      flex: 1;
+      text-align: center;
+      color: darkblue;
+    }
+    
+     
+  </style>
+</head>
+
+<body>
+  <div>
+  <div class="header">
+    <img src="index3\logo.webp" height="40px" width="40px">
+    <h1>Fevoff Industries Private Limited </h1>
+    
+  </div>
+    <!--<h2>Employee Job Form</h2>-->
+    <nav>
+      <a href="#ID Information">ID Information</a>
+      <a href="#parents information">Parents Information</a>
+      <a href="# Software Skills">Software Skills</a>
+      <a href="#Course"> Course</a>
+      <a href="#Upload Documents Data">Upload Documents Data</a>
+      <a href="#Login Portal">Login Portal</a>
+    </nav>
+  </div>
+
+
+  <form method="#" action="app.php">
+
+    <fieldset id="ID Information">
+      <legend><b>ID Information</b></legend>
+      <label for="name">Inter Your Name :</label>
+      <input id="name" type="name" placeholder="Inter Your Name" required><br><br>
+
+      <label for="roll">Inter Your Roll Number :</label>
+      <input id="roll" type="roll" placeholder="Inter Your Roll Number" required><br><br>
+
+      <label for="password">Inter Your Password :</label>
+      <input id="password" type="password" placeholder="Inter Password" required><br><br>
+
+      <label for="contact">Inter Your contact number :</label>
+      <input id="contact" type="contact" placeholder="Inter contact number " required maxlength="10"><br><br>
+
+      <label for="dob">Inter Your dob :</label>
+
+      <input id="dob" type="date" placeholder="Inter Your DOB" required><br><br>
+
+      <label> Choose Your Gender :</label>
+      <label for="male">Male </label>
+      <input id="male" type="radio" name="gender" value="male" required>
+
+      <label for="female">Female </label>
+
+      <input id="female" type="radio" name="gender" value="female" required>
+
+      <label for="other">Other </label>
+
+      <input id="other" type="radio" name="gender" value="other" required><br><br>
+
+      <label for="email">Email :</label>
+      <input Id="email" type="email" placeholder="ragini8463@gmail.com" required><br><br>
+
+
+
+    </fieldset>
+    <fieldset id="parents information">
+
+      <legend><b>Parents Information :</b> </legend>
+
+      <label for="father">Father Name :</label>
+
+      <input id="father" type="father" placeholder="Inter Your Father Name" required><br><br>
+
+      <label for="father"> Father Contact Number :</label>
+
+      <input id="father" type="father" placeholder="Father Contact Number " required><br><br>
+
+      <label for="father"> Mother Name :</label>
+
+      <input id="father" type="father" placeholder="Inter Your Mother Name" required><br><br>
+
+      <label for="father"> Mother contact number:</label>
+
+      <input id="father" type="father" placeholder="Mother Contact Number" required><br><br>
+
+      <label for="mobile">Mobile :</label>
+      <input Id="mobile" type="tel" name="mobile" placeholder="8476452580" pattern="[0-9]{10}" maxlength="10"
+        required><br><br>
+
+      <label for="Address">Address :</label><br>
+      <textarea Id="Address" name="Address" rows="5" cols="40" placeholder="enter complate address"></textarea><br><br>
+
+
+
+    </fieldset>
+    <fieldset id=" Software Skills">
+      <legend><b> Software Skills :</b></legend>
+
+      <input type="checkbox" id="HTML" name="skills" value="HTML">
+      <label for="HTML">HTML</label>
+
+      <input type="checkbox" id="CSS" name="skills" value="CSS">
+      <label for="CSS">CSS</label>
+
+      <input type="checkbox" id="HTML" name="skills" value="JavaScript">
+      <label for="HTML">JavaScript</label>
+
+      <input type="checkbox" id="HTML" name="skills" value="python">
+      <label for="HTML">Python</label>
+
+      <input type="checkbox" id="HTML" name="skills" value="Java">
+      <label for="HTML">Java</label>
+
+      <input type="checkbox" id="HTML" name="skills" value="node.js">
+      <label for="HTML">node.js</label><br><br>
+
+    </fieldset>
+    <fieldset id="Course">
+
+      <legend><b> Course :</b> </legend>
+
+      <label for="course">select course :</label>
+
+      <select id="course" name="course">
+
+        <option value="">select course</option>
+        <option value="">Cyber Security</option>
+        <option value="">Biotechnologies</option>
+        <option value="">computer science</option>
+        <option value="">chemistry</option>
+        <option value="">mathematic</option>
+      </select><br><br>
+
+      <label for="batch"> Preferred batch :</label>
+      <select id="batch" name="select">
+
+        <option value="">Morning</option>
+        <option value="">Afternoon</option>
+        <option value="">Evening</option>
+      </select><br><br>
+
+      <label for="date">Joining Date :</label>
+      <input id="date" name="date" type="date"><br><br>
+
+      <label for="time">Preferred Time :</label>
+      <input id="time" name="time" type="time"><br><br>
+
+    </fieldset>
+    <fieldset id="Upload Documents Data">
+
+      <legend><b>Upload Documents Data :</b></legend>
+
+      Passport Size Photo :
+      <input type="file"><br><br>
+
+      Aadhar Card :
+      <input type="file"><br><br>
+
+
+      10th Marksheet :
+      <input type="file"><br><br>
+
+
+      12th Marksheet :
+      <input type="file"><br><br>
+
+
+      Resume :
+      <input type="file"><br><br>
+
+    </fieldset>
+    <fieldset id="Login Portal">
+      <legend><b>Login Portal :</b></legend>
+
+      <lebal for="username">Username :</lebal>
+      <input id="username" type="text" name="username" placeholder="Enter your username" required><br><br>
+
+      <lebal for="password">Password :</lebal>
+      <input id="password" type="password" name="password" minlength="8" placeholder="Minimum 8 Characters"required><br><br>
+
+      <input id="declare" type="checkbox" required>
+      <label for="declare">I here by declare that the above information is true and correct.</label><br><br>
+
+      <input type="submit" value="Submit form">
+      <input type="reset" value="Reset form">
+      <input type="button" value="print  ">
+
+    </fieldset>
+  </form>
+</body>
+
+</html>
